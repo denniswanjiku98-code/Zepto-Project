@@ -25,10 +25,5 @@ This project uses Microsoft SQL Server to analyse Zepto's product and inventory 
 - GROUP BY and ORDER BY
 - Data type conversion
 
-## Repository Contents
-- Original CSV dataset
-- SQL analysis script
-- Final project report
-
 ## Conclusion
 The analysis provides insights into product availability, pricing, discounts and inventory management, supporting better business decision-making.
